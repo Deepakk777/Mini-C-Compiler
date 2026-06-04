@@ -1,0 +1,20 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini C Compiler</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Mini C Compiler</h1>
+    <form id="uploadForm" enctype="multipart/form-data">
+      <input type="file" name="sourceFile" accept=".c" required />
+      <button type="submit">Compile & Run</button>
+    </form>
+    <pre id="output"></pre>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
